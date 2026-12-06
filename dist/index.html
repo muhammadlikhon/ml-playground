@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9fd">
+  <meta name="description" content="Explore classification, missing data, and regression with interactive machine learning lessons.">
+  <title>ML Playground | Learning Path</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#lesson">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#path" aria-label="ML Playground home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>ML Playground</span>
+      </a>
+      <nav class="top-links" id="lesson-links" aria-label="Site navigation" hidden>
+        <a class="top-link" href="#path">Learning Path</a>
+        <a class="top-link" id="dataset-source" href="https://doi.org/10.24432/C56C76" target="_blank" rel="noopener">Dataset source</a>
+      </nav>
+    </div>
+  </header>
+  <div class="layout layout-path" id="site-layout">
+    <aside class="rail" id="lesson-rail" hidden>
+      <div class="rail-inner">
+        <label class="lesson-picker" for="lesson-picker">
+          <span>Lesson</span>
+          <select id="lesson-picker">
+            <option value="explore">Iris classification</option>
+            <option value="penguins">Palmer Penguins</option>
+            <option value="bikes">Bike Sharing</option>
+          </select>
+        </label>
+        <div id="navigation"></div>
+      </div>
+    </aside>
+    <main class="lesson" id="lesson" tabindex="-1">
+      <div id="view">
+        <section class="path-hero">
+          <div class="path-intro">
+            <p class="path-eyebrow">Learning Path</p>
+            <h1>Learn machine learning by doing.</h1>
+          </div>
+        </section>
+      </div>
+      <noscript>Enable JavaScript to run the Iris lab in your browser.</noscript>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
